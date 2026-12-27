@@ -17,8 +17,6 @@ spark = SparkSession.builder\
     .master("local[*]")\
     .getOrCreate()
 
-print(spark)
-
 try:
     people_df = spark.createDataFrame(people, ["first_name", "last_name", "age", "gender"])
 
